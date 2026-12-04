@@ -141,7 +141,7 @@ body {
        Each radial-gradient is a round, blurry glow. Read them like:
        radial-gradient(SIZE at LEFT-POSITION TOP-POSITION, GLOW COLOR, fades to transparent by X%).
        The first glow in the list is drawn on top. */
-     background-image:url(assets/Orangeandyellowbackground.avif);
+     background-image:url(assets/TacosWallpaper.jpg);
        /*background:
       /*  radial-gradient(60rem 60rem at 12% -10%, rgba(139, 92, 255, 0.35), transparent 60%),  /* Purple glow peeking in from the top-left. */
        /* radial-gradient(50rem 50rem at 110% 10%, rgba(224, 92, 200, 0.28), transparent 55%), /* Pink glow from just off the right edge. */
